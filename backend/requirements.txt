@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+requests
+pdfplumber
+python-docx
+easyocr
+openpyxl
+python-multipart
